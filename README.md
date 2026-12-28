@@ -75,6 +75,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Where the joules go in verified code](https://chakibbelgaid.com/writing/rattle-zlib-energy/) - Measures the CPU energy of the verified zlib against Rust and C codecs, and the energy that checking its proofs adds to a build, with raw logs.
 - [Building Rattle and trying it from a web server to proofs](https://qiita.com/Wanyaldee/items/d1aaeee37a92e9e37b22) - Bootstraps the compiler, writes three small programs, has an agent prove two contracts, and plants bugs to test the proofs, in Japanese.
 - [Don't read the code, prove it](https://vanja.io/anthropic-rattle/) - Three Claude models write AnTT proofs for seven challenges in a loop judged by the proof checker, with an example of a weak specification that accepts useless code.
+- [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Logs of two source builds on Intel and AMD with the same SHA-256, and a rerun of the upstream zlib benchmark on a Cascade Lake VM (1.24x libdeflate on whole files); proofs not audited.
 
 ## Discussion
 
