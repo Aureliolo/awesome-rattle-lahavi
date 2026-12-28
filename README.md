@@ -150,6 +150,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [ratnes](https://github.com/mikolalysenko/ratnes) - An NES emulator that doubles as a formal model of the console, proved total in CI and built to prove lower bounds on speedruns; its accuracy against real hardware is tested, not proved.
 - [rattlesnake](https://github.com/BastianMIllan/rattlesnake) - A Solana sBPF interpreter proved equal to a formal specification that is tested against Agave; its faster Fang engine is a prototype and mostly unproved.
 - [diamondback](https://github.com/haileyok/diamondback) - An AT Protocol personal data server proved memory safe down to its machine code in CI, with functional proofs for parts of its storage, parsing, and encoding.
+- [rat-sdk](https://github.com/fwmu/rat-sdk) - A library for Solana programs, with a starter and examples; account parsing and the examples' money rules are proved, while the unsafe glue and the on-chain bytecode are tested, not proved.
 
 ### Proofs in AnTT
 
