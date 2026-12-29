@@ -151,6 +151,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattlesnake](https://github.com/BastianMIllan/rattlesnake) - A Solana sBPF interpreter proved equal to a formal specification that is tested against Agave; its faster Fang engine is a prototype and mostly unproved.
 - [diamondback](https://github.com/haileyok/diamondback) - An AT Protocol personal data server proved memory safe down to its machine code in CI, with functional proofs for parts of its storage, parsing, and encoding.
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - A library for Solana programs, with a starter and examples; account parsing and the examples' money rules are proved, while the unsafe glue and the on-chain bytecode are tested, not proved.
+- [Rattlebuild](https://github.com/renaesop/rattlebuild) - A JavaScript, TypeScript, and CSS bundler for Node.js and the browser, written partly in Rattle; nothing is proved, and its WebAssembly backend is unverified.
 
 ### Proofs in AnTT
 
