@@ -154,6 +154,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Rattlebuild](https://github.com/renaesop/rattlebuild) - A JavaScript, TypeScript, and CSS bundler for Node.js and the browser, written partly in Rattle; nothing is proved, and its WebAssembly backend is unverified.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows and drawing for Open Rattle on Apple Silicon. Integer window geometry and some event rules are proved, while the full GUI is built unproved.
 - [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - A terminal program in Portuguese that finds the valid Brazilian taxpayer numbers one digit away from a given one, with proofs that it finds them all and that almost 1 in 6 valid numbers has at least one.
+- [Rattle Queue (Diamondback)](https://github.com/MacHatter1/rattle-queue) - An in-memory job queue with expiring leases and bounded retries; the rules for a single job, such as rejecting stale receipts, are proved, while the queue itself is tested.
 
 ### Proofs in AnTT
 
