@@ -114,6 +114,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 - [rattle-lang.org](https://rattle-lang.org/) - An unofficial guide with a host readiness checker, annotated code walkthroughs, and a threat-model explainer.
 - [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - A command-line and MCP search for lemmas already proved in Rattle's libraries, by goal, name, or phrase, plus a small library of extra lemmas.
+- [Rattlify](https://hirademami.github.io/rattlify/) - A browser course with 65 short lessons, eight contract puzzles, a game and a printable cheat sheet, in 11 languages.
 
 ## Projects
 
